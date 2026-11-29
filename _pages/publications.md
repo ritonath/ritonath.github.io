@@ -6,22 +6,22 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">An up-to-date list is also on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</div>
+<div class="wordwrap">An up-to-date list is also on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</div>
 {% endif %}
 
 {% include base_path %}
 
 <!-- Journal articles are generated automatically from the files in the _publications folder. -->
 {% for category in site.publication_category %}
-  {% assign title_shown = false %}
-  {% for post in site.publications reversed %}
-    {% if post.category != category[0] %}{% continue %}{% endif %}
-    {% unless title_shown %}
-      <h2>{{ category[1].title }}</h2><hr />
-      {% assign title_shown = true %}
-    {% endunless %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% assign title_shown = false %}
+{% for post in site.publications reversed %}
+{% if post.category != category[0] %}{% continue %}{% endif %}
+{% unless title_shown %}
+<h2>{{ category[1].title }}</h2><hr />
+{% assign title_shown = true %}
+{% endunless %}
+{% include archive-single.html %}
+{% endfor %}
 {% endfor %}
 
 ## Under review
