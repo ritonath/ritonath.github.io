@@ -12,11 +12,16 @@ redirect_from:
 [Download full CV (PDF)](/files/cv.pdf)
 <!-- Upload your PDF CV to the /files folder with the name cv.pdf -->
 
+Current position
+======
+* **Specialist Scientist**, Centre for infrastructure, Sustainable Transportation and Urban Planning (CiSTUP), Indian Institute of Science, Bengaluru, 2026 – present
+  * Battery swapping station management, IISc–Shell collaborative project
+
 Education
 ======
-* **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – present
+* **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – 2026 (thesis submitted July 2026)
   * Thesis: Electric bus charge scheduling with infrastructure planning and trip assignment
-  * Advisor: Prof. Tarun Rambha · CGPA 8.0
+  * Advisor: [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/) · CGPA 8.0
 * **M.Tech (Research), Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2018 – 2021
   * Thesis: Rebalancing bicycle-sharing systems using deterministic policy gradients · CGPA 8.95
 * **B.E., Civil Engineering**, Jadavpur University, Kolkata, 2013 – 2017 · CGPA 8.93
