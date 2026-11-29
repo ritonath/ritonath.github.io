@@ -9,56 +9,44 @@ redirect_from:
 
 {% include base_path %}
 
+[Download full CV (PDF)](/files/cv.pdf)
+<!-- Upload your PDF CV to the /files folder with the name cv.pdf -->
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – present
+  * Thesis: Electric bus charge scheduling with infrastructure planning and trip assignment
+  * Advisor: Prof. Tarun Rambha · CGPA 8.0
+* **M.Tech (Research), Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2018 – 2021
+  * Thesis: Rebalancing bicycle-sharing systems using deterministic policy gradients · CGPA 8.95
+* **B.E., Civil Engineering**, Jadavpur University, Kolkata, 2013 – 2017 · CGPA 8.93
 
-Work experience
+Research experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Jun – Aug 2024:** Visiting researcher, Professorship of Business Analytics & Intelligent Systems, TU Munich (host: Prof. Maximilian Schiffer)
+* **May – Jun 2016, Jun 2015:** Summer intern, Dept. of Applied Mechanics & Aerospace Engineering, IIT Madras (advisors: Prof. Sayan Gupta, Prof. Sunetra Sarkar)
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Fellowships and awards
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Runner-up, Best Research Presentation (Transportation & Logistics track), IMRC 2024, IIM Ahmedabad
+* Prime Minister's Research Fellowship (PMRF), 2021 – 2025
+* Qualcomm Innovation Fellowship India, 2019 (with Helen Thomas), for "Data-Driven Inverse Models for Vehicular Traffic"
+
+Selected coursework
+======
+Reinforcement Learning (A+) · Traffic Network Equilibrium (A+) · Choice Modelling (A+) · Linear and Non-linear Optimization (A) · Game Theory (A) · Mathematics for Civil Engineering (A)
+
+Workshops and schools
+======
+* Summer School on Large-Scale Optimization, IIT Bombay, Jun 2025
+* Workshop on Advances in Data-Driven Optimization, IIM Ahmedabad, Apr 2025
+* MIP Workshop 2024 (poster), IIT Bombay, Dec 2024
+* PMRF Annual Symposium 2024 (poster), IIT Indore, Mar 2024
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+See the [Publications](/publications/) page.
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+See the [Teaching](/teaching/) page.
