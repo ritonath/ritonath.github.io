@@ -4,6 +4,18 @@ title: "Research"
 author_profile: true
 ---
 
+## Current work: battery swapping station management
+
+As a Specialist Scientist at CiSTUP, IISc, I work on the planning and operation of battery swapping stations for electric vehicles, in a collaborative research project between IISc and Shell.
+
+<!-- Add a few sentences on the problem and your approach once you're happy to share them publicly. -->
+
+## Current work: distributionally robust vehicle scheduling
+
+I am developing distributionally robust optimization models for vehicle scheduling under uncertainty. Instead of assuming one probability distribution for uncertain quantities, the schedule is built to perform well across a whole family of plausible distributions, so it stays reliable when real conditions differ from historical data. This work is in collaboration with [Prof. Arjun Ramachandra](https://www.iimb.ac.in/user/253/arjun-ramachandra) (Decision Sciences, IIM Bangalore).
+
+<!-- Add which uncertainty you model (e.g. travel times, energy use) and your solution approach. -->
+
 ## Co-optimizing station locations, trip assignment and charging schedules for electric buses
 
 Electric bus operators usually decide where to build chargers, which trips each bus serves, and when each bus charges as three separate problems. I formulate them as one mixed-integer linear program and solve large instances with an iterated local search heuristic. Planning them jointly cuts operating costs by about 14.1% and total costs by about 4.1% compared with sequential planning.
