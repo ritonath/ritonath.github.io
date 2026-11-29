@@ -26,16 +26,25 @@ author_profile: true
 
 ## Under review
 
-- A. Baldua, **R. B. Nath**, S. Vasudeva and T. Rambha. Charge scheduling and infrastructure planning for solar-integrated electric bus systems. *Under review.*
+- **R. B. Nath**, M. Baldua, V. Vasudeva and T. Rambha. "Charge schedule optimization and infrastructure planning for solar-integrated electric bus transit systems." Under review. [[arXiv]](https://arxiv.org/abs/2504.20790) [[Code]](https://github.com/transnetlab/csp-res)
+
+## Working papers
+
+- **R. B. Nath**, A. Ramachandra and T. Rambha. "Distributionally robust vehicle scheduling problem." In preparation.
+- **R. B. Nath** and T. Rambha. "Managing battery swapping station operations." In preparation.
 
 ## Conference presentations
 
-<!-- Fill in the exact titles and dates. -->
-- **R. B. Nath** and T. Rambha. *[Add title]*. Indian Management Research Conference (IMRC), IIM Ahmedabad, 2024. **Runner-up, Best Research Presentation (Transportation & Logistics track).**
-- **R. B. Nath**, T. Rambha and M. Schiffer. *[Add title]*. 33rd European Conference on Operational Research (EURO 2024), Technical University of Denmark, Copenhagen, 2024.
-- **R. B. Nath** and T. Rambha. *[Add title — variable neighbourhood search for joint optimization of e-bus planning]*. Transportation Research Board (TRB) 103rd Annual Meeting, Washington, D.C., 2024.
+- **R. B. Nath**, M. Baldua, V. Vasudeva and T. Rambha. "Charge schedule optimization for solar-integrated electric bus transit systems." India Management Research Conference (IMRC), IIM Ahmedabad, 2024. **Runner-up, Best Research Presentation (Transportation & Logistics track).**
+- **R. B. Nath**, M. Baldua, V. Vasudeva and T. Rambha. "Charge scheduling with renewables for electric buses using stochastic optimization." 33rd European Conference on Operational Research (EURO 2024), Technical University of Denmark, 2024.
+- **R. B. Nath**, T. Rambha and M. Schiffer. "Joint optimization of station locations, trip assignment, and charging schedules for electric buses using variable neighborhood search." 103rd Transportation Research Board (TRB) Annual Meeting, Washington, D.C., 2024.
+- **R. B. Nath**, A. Kadwe and T. Rambha. "Optimizing charging schedules and vehicle assignment for electric bus fleet." INFORMS Annual Meeting, 2022.
 
 ## Posters
 
-- MIP Workshop 2024, IIT Bombay, December 2024.
-- PMRF Annual Symposium 2024, IIT Indore, March 2024.
+- "On the impact of co-optimizing station locations, trip assignment, and charging schedules for electric buses." Mixed Integer Programming (MIP) International Workshop, IIT Bombay, December 2024.
+- "On the impact of co-optimizing station locations, trip assignment, and charging schedules for electric buses." PMRF Annual Symposium, IIT Indore, March 2024.
+
+## Invited talks
+
+- "Dynamic rebalancing in bicycle sharing systems using deterministic policy gradients." Online Workshop on Deep Reinforcement Learning, IISc Bangalore, October 2021.
