@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Rito Brata Nath"
 title_separator          : "-"
 name                     : &name "Rito Brata Nath"
-description              : &description "Rito Brata Nath — Ph.D. candidate at the Indian Institute of Science working on electric bus fleet planning, charge scheduling and optimization"
+description              : &description "Rito Brata Nath — Specialist Scientist at CiSTUP, Indian Institute of Science, working on battery swapping, electric bus fleet planning and optimization"
 url                      : https://ritonath.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ritonath/ritonath.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Rito Brata Nath"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. candidate, Transportation Systems Engineering, IISc Bengaluru"
+  bio              : "Specialist Scientist, CiSTUP, Indian Institute of Science, Bengaluru"
   location         : "Bengaluru, India"
   employer         : "Indian Institute of Science"
   uri              : # URL
@@ -142,7 +142,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           : "Rito Brata Nath — electric bus fleet and schedule optimization, IISc Bengaluru"
+og_description           : "Rito Brata Nath — Specialist Scientist at CiSTUP, IISc Bengaluru: battery swapping and electric bus optimization"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
