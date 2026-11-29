@@ -7,15 +7,17 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in **Transportation Systems Engineering** in the [Department of Civil Engineering](https://civil.iisc.ac.in/), [Indian Institute of Science (IISc)](https://iisc.ac.in/), Bengaluru, advised by [Prof. Tarun Rambha](https://cistup.iisc.ac.in/). I am a recipient of the **Prime Minister's Research Fellowship (PMRF)**.
+I am a **Specialist Scientist** at the [Centre for infrastructure, Sustainable Transportation and Urban Planning (CiSTUP)](https://cistup.iisc.ac.in/), [Indian Institute of Science (IISc)](https://iisc.ac.in/), Bengaluru. I currently work on **battery swapping station management** in a collaborative research project between IISc and Shell.
 
-My research is on **optimization for sustainable public transport**. My doctoral work develops models and algorithms that jointly plan charging infrastructure, assign trips and schedule charging for electric bus fleets. I work with mixed-integer programming, stochastic optimization and large-neighbourhood heuristics. Earlier, in my M.Tech (Research) at IISc, I used reinforcement learning to rebalance bicycle-sharing systems.
+I submitted my **Ph.D. thesis** in Transportation Systems Engineering at the [Department of Civil Engineering](https://civil.iisc.ac.in/), IISc, in **July 2026**, under the supervision of [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/). My doctoral research, supported by the **Prime Minister's Research Fellowship (PMRF)**, developed models and algorithms that jointly plan charging infrastructure, assign trips and schedule charging for electric bus fleets. Earlier, in my M.Tech (Research) at IISc, I used reinforcement learning to rebalance bicycle-sharing systems.
 
-**Research interests:** electric bus fleet planning and charge scheduling · stochastic and large-scale optimization · solar-integrated transit systems · reinforcement learning for shared mobility.
+**Research interests:** battery swapping and charging infrastructure for electric mobility · electric bus fleet planning and charge scheduling · stochastic and large-scale optimization · reinforcement learning for shared mobility.
 
 News
 ------
 <!-- Add a new line at the TOP whenever something happens. Keep the 6-8 most recent. -->
+- **2026:** Joined CiSTUP, IISc, as a Specialist Scientist, working on battery swapping station management in an IISc–Shell project.
+- **Jul 2026:** Submitted my Ph.D. thesis at IISc.
 - **Jun 2025:** Attended the Summer School on Large-Scale Optimization, IIT Bombay.
 - **Apr 2025:** Attended the Workshop on Advances in Data-Driven Optimization, IIM Ahmedabad.
 - **Dec 2024:** Presented a poster at the MIP Workshop 2024, IIT Bombay.
