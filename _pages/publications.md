@@ -24,10 +24,6 @@ author_profile: true
 {% endfor %}
 {% endfor %}
 
-## Under review
-
-- **R. B. Nath**, M. Baldua, V. Vasudeva and T. Rambha. "Charge schedule optimization and infrastructure planning for solar-integrated electric bus transit systems." Under review. [[arXiv]](https://arxiv.org/abs/2504.20790) [[Code]](https://github.com/transnetlab/csp-res)
-
 ## Working papers
 
 - **R. B. Nath**, A. Ramachandra and T. Rambha. "Distributionally robust vehicle scheduling problem." In preparation.
