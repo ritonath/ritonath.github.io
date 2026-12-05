@@ -30,7 +30,7 @@ Education
 
 Internships and collaborative research
 ======
-* **Jun – Aug 2024:** Professorship for Business Analytics & Intelligent Systems, Technical University of Munich, Germany: electric bus fleet and charge schedule optimization (collaborator: Prof. Maximilian Schiffer)
+* **Jun – Aug 2024:** Professorship for Business Analytics & Intelligent Systems, Technical University of Munich, Germany: electric bus fleet and charge schedule optimization (collaborator: [Prof. Maximilian Schiffer](https://www.hec.edu/en/faculty-research/faculty-directory/faculty-member/schiffer-maximilian), now at HEC Paris)
 * **May – Jun 2016:** Department of Applied Mechanics & Aerospace Engineering, IIT Madras: study of FSI dynamics using inviscid flow solvers (advisors: Prof. Sayan Gupta, Prof. Sunetra Sarkar)
 
 Fellowships and awards
