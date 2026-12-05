@@ -14,17 +14,17 @@ I am developing distributionally robust optimization models for vehicle scheduli
 
 <!-- Add which uncertainty you model (e.g. travel times, energy use) and your solution approach. -->
 
-## Co-optimizing station locations, trip assignment and charging schedules for electric buses
-
-Electric bus operators usually decide where to build chargers, which trips each bus serves, and when each bus charges as three separate problems. I formulate them as one mixed-integer linear program and solve large instances with an iterated local search heuristic. Planning them jointly cuts operating costs by about 14.1% and total costs by about 4.1% compared with sequential planning.
-
-*Paper:* [Transportation Research Part C, 2024](https://doi.org/10.1016/j.trc.2024.104839)
-
 ## Charge scheduling and infrastructure planning for solar-integrated e-bus systems
 
 On-site solar generation can lower charging costs, but it varies with the seasons. I model the joint planning of charging station capacity, battery storage and solar panels, together with charge scheduling, as a two-stage multi-scenario linear program, and solve it with Benders decomposition. On data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), solar generation at selected terminals cuts costs by 9.72% and 23.79% respectively.
 
 *Paper:* [Transportation Research Part E, 2027](https://doi.org/10.1016/j.tre.2026.105416)
+
+## Co-optimizing station locations, trip assignment and charging schedules for electric buses
+
+Electric bus operators usually decide where to build chargers, which trips each bus serves, and when each bus charges as three separate problems. I formulate them as one mixed-integer linear program and solve large instances with an iterated local search heuristic. Planning them jointly cuts operating costs by about 14.1% and total costs by about 4.1% compared with sequential planning.
+
+*Paper:* [Transportation Research Part C, 2024](https://doi.org/10.1016/j.trc.2024.104839)
 
 ## Dynamic rebalancing of bike-sharing systems with deterministic policy gradients
 
