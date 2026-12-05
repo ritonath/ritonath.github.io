@@ -16,7 +16,7 @@ I am developing distributionally robust optimization models for vehicle scheduli
 
 ## Charge scheduling and infrastructure planning for solar-integrated e-bus systems
 
-On-site solar generation can lower charging costs, but it varies with the seasons. I model the joint planning of charging station capacity, battery storage and solar panels, together with charge scheduling, as a two-stage multi-scenario linear program, and solve it with Benders decomposition. On data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), solar generation at selected terminals cuts costs by 9.72% and 23.79% respectively.
+On-site solar generation can lower charging costs, but it varies with the seasons. I model the joint planning of charging station capacity, battery storage and solar panels, together with charge scheduling, as a two-stage multi-scenario linear program, and solve it with Benders decomposition. On data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), solar generation at selected terminals cuts costs by 11.18% and 21.57% respectively.
 
 *Paper:* [Transportation Research Part E, 2027](https://doi.org/10.1016/j.tre.2026.105416)
 
