@@ -22,4 +22,4 @@ author_profile: true
 
 **IISc courses**
 - Transportation Systems Modelling (2024)
-- Traffic Network Equilibrium (2023, 2024)
+- Traffic Network Equilibrium (2022, 2023, 2024)
