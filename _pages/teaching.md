@@ -6,7 +6,7 @@ author_profile: true
 
 ## Online courses offered (ISSS)
 
-- Large-Scale Linear and Stochastic Optimization Using Python (2025)
+- Large-Scale Linear and Stochastic Optimization Using Python (2025) · [Slides](/files/isss-large-scale-optimization-2025.pdf)
 - Optimization Using Python (2024)
 - Transportation Optimization (2023)
 - Optimization Methods (2022)
