@@ -22,7 +22,7 @@ Electric bus operators usually decide where to build chargers, which trips each 
 
 ## Charge scheduling and infrastructure planning for solar-integrated e-bus systems
 
-On-site solar generation can lower charging costs, but it is uncertain. I model the planning problem as a two-stage stochastic program and test it on data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), with cost savings of 16.48% and 32.00% respectively.
+On-site solar generation can lower charging costs, but it varies with the seasons. I model the joint planning of charging station capacity, battery storage and solar panels, together with charge scheduling, as a two-stage multi-scenario linear program, and solve it with Benders decomposition. On data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), solar generation at selected terminals cuts costs by 9.72% and 23.79% respectively.
 
 *Paper:* [Transportation Research Part E, 2027](https://doi.org/10.1016/j.tre.2026.105416)
 
