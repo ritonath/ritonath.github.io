@@ -4,11 +4,9 @@ title: "Research"
 author_profile: true
 ---
 
-## Current work: battery swapping station management
+## Current work: battery swapping operations for electric fleets
 
-As a Specialist Scientist at CiSTUP, IISc, I work on the planning and operation of battery swapping stations for electric vehicles, in a collaborative research project between IISc and Shell.
-
-<!-- Add a few sentences on the problem and your approach once you're happy to share them publicly. -->
+In an IISc–Shell collaborative project at CiSTUP, I develop optimization models for swap allocation and battery charge scheduling at swapping stations serving commercial fleets of electric two- and three-wheelers.
 
 ## Current work: distributionally robust vehicle scheduling
 
@@ -26,7 +24,7 @@ Electric bus operators usually decide where to build chargers, which trips each 
 
 On-site solar generation can lower charging costs, but it is uncertain. I model the planning problem as a two-stage stochastic program and test it on data from Durham Region Transit (Ontario, Canada) and Action Buses (Canberra, Australia), with cost savings of 16.48% and 32.00% respectively.
 
-*Status:* under review.
+*Paper:* [Transportation Research Part E, 2027](https://doi.org/10.1016/j.tre.2026.105416)
 
 ## Dynamic rebalancing of bike-sharing systems with deterministic policy gradients
 
