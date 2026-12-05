@@ -23,5 +23,5 @@ Recent updates
 - **Apr 2025:** Attended the Workshop on Advances in Data-Driven Optimization, IIM Ahmedabad.
 - **Dec 2024:** Presented a poster at the MIP Workshop 2024, IIT Bombay.
 - **Dec 2024:** Runner-up, Best Research Presentation (Transportation & Logistics track), IMRC 2024, IIM Ahmedabad.
-- **Sep 2024:** Paper on co-optimizing e-bus station locations, trip assignment and charging schedules published in *Transportation Research Part C*.
-- **Jun–Aug 2024:** Research visit to the Professorship of Business Analytics & Intelligent Systems, TU Munich (host: Prof. Maximilian Schiffer).
+- **2024:** Paper on co-optimizing e-bus station locations, trip assignment and charging schedules published in *Transportation Research Part C*.
+- **Jun–Aug 2024:** Research visit to the Professorship of Business Analytics & Intelligent Systems, TU Munich (host: [Prof. Maximilian Schiffer](https://www.hec.edu/en/faculty-research/faculty-directory/faculty-member/schiffer-maximilian), now at HEC Paris).
