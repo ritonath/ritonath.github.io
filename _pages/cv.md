@@ -14,22 +14,23 @@ redirect_from:
 
 Current position
 ======
-* **Specialist Scientist**, Centre for infrastructure, Sustainable Transportation and Urban Planning (CiSTUP), Indian Institute of Science, Bengaluru, 2026 – present
-  * Battery swapping station management, IISc–Shell collaborative project
+* **Specialist Scientist**, Centre for infrastructure, Sustainable Transportation and Urban Planning (CiSTUP), Indian Institute of Science, Bengaluru, July 2026 – present
+  * IISc–Shell collaborative project: optimization models for swap allocation and battery charge scheduling at swapping stations serving commercial fleets of electric two- and three-wheelers
 
 Education
 ======
-* **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – 2026 (thesis submitted July 2026)
-  * Thesis: Electric bus charge scheduling with infrastructure planning and trip assignment
+* **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – 2027
+  * Thesis: *Optimization Frameworks for Transit Trip Assignment, Electric Bus Charging Infrastructure Planning, and Charge Scheduling*
+  * Thesis submitted July 2026; defence expected January 2027
   * Advisor: [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/) · CGPA 8.0
 * **M.Tech (Research), Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2018 – 2021
-  * Thesis: Rebalancing bicycle-sharing systems using deterministic policy gradients · CGPA 8.95
+  * Thesis: *Rebalancing in Bicycle Sharing Systems using Deterministic Policy Gradients* · CGPA 8.95
 * **B.E., Civil Engineering**, Jadavpur University, Kolkata, 2013 – 2017 · CGPA 8.93
 
-Research experience
+Internships and collaborative research
 ======
-* **Jun – Aug 2024:** Visiting researcher, Professorship of Business Analytics & Intelligent Systems, TU Munich (host: Prof. Maximilian Schiffer)
-* **May – Jun 2016, Jun 2015:** Summer intern, Dept. of Applied Mechanics & Aerospace Engineering, IIT Madras (advisors: Prof. Sayan Gupta, Prof. Sunetra Sarkar)
+* **Jun – Aug 2024:** Professorship for Business Analytics & Intelligent Systems, Technical University of Munich, Germany: electric bus fleet and charge schedule optimization (collaborator: Prof. Maximilian Schiffer)
+* **May – Jun 2016:** Department of Applied Mechanics & Aerospace Engineering, IIT Madras: study of FSI dynamics using inviscid flow solvers (advisors: Prof. Sayan Gupta, Prof. Sunetra Sarkar)
 
 Fellowships and awards
 ======
@@ -47,6 +48,17 @@ Workshops and schools
 * Workshop on Advances in Data-Driven Optimization, IIM Ahmedabad, Apr 2025
 * MIP Workshop 2024 (poster), IIT Bombay, Dec 2024
 * PMRF Annual Symposium 2024 (poster), IIT Indore, Mar 2024
+
+Students supervised
+======
+* Madhusudan Baldua (M.Tech, IISc, 2024): *Solar Power-Based Multi-Scenario Charge Scheduling for Electric Buses with Energy Consumption Variations Using Benders' Decomposition*
+* Akshay Kadwe (M.Tech, IISc, 2022): *Optimizing Charging Schedules for Electric Bus Fleets*
+
+Technical skills
+======
+* **Programming:** Python, R, MATLAB, C, C++
+* **Optimization solvers:** CPLEX, Gurobi, MOSEK, SCIP
+* **Data and visualization:** MySQL, Tableau, AnyLogic
 
 Publications
 ======
