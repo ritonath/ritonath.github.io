@@ -41,7 +41,7 @@ Fellowships and awards
 
 Selected coursework
 ======
-Reinforcement Learning (A+) · Traffic Network Equilibrium (A+) · Choice Modelling (A+) · Linear and Non-linear Optimization (A) · Game Theory (A) · Mathematics for Civil Engineering (A)
+Reinforcement Learning (A+) · Traffic Network Equilibrium (A+) · Choice Modelling (A+) · Linear and Non-linear Optimization (A) · Game Theory (A) · Mathematics for Civil Engineers (A)
 
 Workshops and schools
 ======
