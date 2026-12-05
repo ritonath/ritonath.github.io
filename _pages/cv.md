@@ -20,11 +20,12 @@ Current position
 Education
 ======
 * **Ph.D., Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2021 – 2027
-  * Thesis: *Optimization Frameworks for Transit Trip Assignment, Electric Bus Charging Infrastructure Planning, and Charge Scheduling*
+  * Thesis: *Optimization Frameworks for Transit Trip Assignment, Electric Bus Charging Infrastructure Planning, and Charge Scheduling* · CGPA 8.00
   * Thesis submitted July 2026; defence expected January 2027
-  * Advisor: [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/) · CGPA 8.0
+  * Advisor: [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/)
 * **M.Tech (Research), Transportation Systems Engineering**, Indian Institute of Science, Bengaluru, 2018 – 2021
   * Thesis: *Rebalancing in Bicycle Sharing Systems using Deterministic Policy Gradients* · CGPA 8.95
+  * Advisor: [Prof. Tarun Rambha](https://cistup.iisc.ac.in/tarun/)
 * **B.E., Civil Engineering**, Jadavpur University, Kolkata, 2013 – 2017 · CGPA 8.93
 
 Internships and collaborative research
