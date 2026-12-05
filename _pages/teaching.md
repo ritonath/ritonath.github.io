@@ -16,9 +16,9 @@ author_profile: true
 ## Teaching assistant
 
 **NPTEL courses**
-- Traffic Engineering (2024)
-- Constrained and Unconstrained Optimization (2023)
-- Optimization Methods for Civil Engineering (2022)
+- Traffic Engineering (2024) · [TA session videos](https://www.youtube.com/playlist?list=PLmghffv-gUY_S00JBSKKX4jUnR1otQtj5)
+- Constrained and Unconstrained Optimization (2023) · [TA session videos](https://www.youtube.com/playlist?list=PLmghffv-gUY_vYX2qmBLGupVyabtgNuW5)
+- Optimization Methods for Civil Engineering (2022) · [TA session videos](https://www.youtube.com/playlist?list=PLmghffv-gUY-gKF4P3FgncM39beKol7GQ)
 
 **IISc courses**
 - Transportation Systems Modelling (2024)
